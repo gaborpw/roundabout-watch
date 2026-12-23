@@ -45,14 +45,23 @@ wrong ones.
 
 ## Rules
 
+Peter's shared rules are in `~/harness/rules/` on the Mac; start from
+`~/harness/AGENTS.md`. Cloud sessions and the review bots can't read that
+folder, so the rules below stand on their own, and they win where they are
+stricter.
+
 Standing rules for every session here. They outrank convenience.
 
-1. **Show the change before making it.** Propose the edit, wait for a yes.
-   `.claude/settings.json` (`permissions.defaultMode: "default"`) enforces the
-   before/after diff; don't route around it by piping a heredoc through Bash.
-2. **One change at a time.** A refactor and a feature are two approvals, not
-   one. If a task needs five files touched, say so first and get agreement on
-   the shape before touching any of them.
+1. **Show the big changes before making them.** Get a yes on a short plan
+   before a new feature, a change to stored data or its schema, a new
+   dependency, or anything touching sign-in, security, payments or a live
+   service. Everything else Peter asked for (fixes, small changes, tests,
+   copy, styling) goes ahead: say afterwards what changed. After a yes,
+   build the whole plan, and come back only if the goal, cost or risk
+   changes. Never write files through a Bash heredoc to get around the
+   permission mode in `.claude/settings.json`.
+2. **Keep changes separate.** A refactor and a feature are two changes,
+   never mixed in one.
 3. **Run `make check` before saying it works.** "It should work" is not a
    report. If it was not run, say it was not run.
 4. **Do what was asked.** No extra features, no drive-by renames, no
