@@ -12,15 +12,19 @@ name: OpenCodeReview
 #                            Mac (the same kind Playthroughd's review uses)
 # Until it is set, the job says so in its log and passes.
 #
-# After its first review of a pull request, a push is re-reviewed from the
-# last commit it saw, reporting only Must fix findings, as REVIEW.md says.
+# It runs once, when a pull request opens ready or leaves draft, not on every
+# push. For another review after fixes, press "Convert to draft" and then
+# "Ready for review", or run `gh pr ready --undo <number>` and then
+# `gh pr ready <number>`. That one starts from the last commit it saw and
+# reports only Must fix findings (ADR 0010).
 #
-# Minutes: one job per push to a pull request, a few minutes each (not yet
-# measured), billed to the account's Actions allowance like CI.
+# Minutes: one job per review, a few minutes each (not yet measured). Free
+# while the repository is public; a private one pays by the minute. Each
+# review also uses some of Peter's Claude subscription.
 
 on:
   pull_request:
-    types: [opened, synchronize, reopened, ready_for_review]
+    types: [opened, ready_for_review]
 
 # id-token lets claude-code-action exchange the run's identity for the Claude
 # GitHub App's token (the same permissions Playthroughd's review runs with).

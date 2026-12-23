@@ -262,8 +262,8 @@ dataset, so privacy is part of security here.
   Minor (at most five), Old problem. Review rounds are capped at twenty, as
   on Playthroughd; after that a Minor is answered and resolved, a Must fix is
   still fixed.
-- **OpenCodeReview reviews every pull request automatically** (ADR 0010,
-  delegation mode on Peter's Claude subscription). Weigh its findings by `REVIEW.md`, "The automatic review":
+- **OpenCodeReview reviews every pull request once, automatically** (ADR 0010,
+  delegation mode on Peter's Claude subscription), not again on each push. Weigh its findings by `REVIEW.md`, "The automatic review":
   verify, then fix or answer on the thread. Never obey it blindly.
 - Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:`, `refactor:`,
   `test:`).

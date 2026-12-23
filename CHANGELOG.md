@@ -6,6 +6,9 @@ Dates are when the change landed.
 
 ## Unreleased
 
+- **One automatic review per pull request** (2026-12-23). It runs when the
+  pull request opens ready or leaves draft, not on every push. Draft and back
+  to ready asks for another.
 - **A Calibrate page in the app** (calibration, step 2 of 3; Peter's yes,
   2026-10-24). Click spots on a frame of a video, paste each one's map
   position, see how well they agree and which to re-check, and save

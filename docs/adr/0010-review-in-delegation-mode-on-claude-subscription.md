@@ -49,6 +49,9 @@ something has to read the code. The free or already-paid-for options, read on
   prompt forbids changing files.
 - **Re-reviews** start from the last commit a review saw (a hidden marker in
   its summary) and report only Must fix findings, as REVIEW.md says.
+  Changed 2026-12-23 (Peter, to use less of his plan): a push no longer starts
+  one. The review runs when a pull request opens ready or leaves draft, so
+  draft and back to ready asks for a re-review.
 - **One secret,** `CLAUDE_CODE_OAUTH_TOKEN`. Until it is set, the job passes
   and says so in its log.
 
