@@ -16,6 +16,8 @@ pull request at a time (`docs/architecture.md`, "Build order").
 | Read | For |
 |---|---|
 | [`CLAUDE.md`](CLAUDE.md) | The rules every change follows |
+| [`.claude/rules/code.md`](.claude/rules/code.md) | The rules for code, tests and CI (26–37, 47–49) |
+| [`docs/how-we-work.md`](docs/how-we-work.md) | How to give Peter steps and shopping lists, and why some rules exist |
 | [`docs/next.md`](docs/next.md) | Where things stand and what's waiting on Peter |
 | [`docs/vision.md`](docs/vision.md) | What Peter wants, in Peter's own words |
 | [`docs/architecture.md`](docs/architecture.md) | How the code fits together, and the build order |

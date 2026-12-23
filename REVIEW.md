@@ -1,7 +1,8 @@
 # Review rules
 
 How pull requests here are reviewed. CLAUDE.md is the standard the code is
-held to; this file says how findings are weighed and reported. Kept short on
+held to, with its code rules (26–37 and 47–49) in `.claude/rules/code.md`:
+read both. This file says how findings are weighed and reported. Kept short on
 purpose: a long rules file dilutes the rules that matter. The shape is
 copied from Playthroughd's REVIEW.md (its ADR 0013).
 
@@ -27,6 +28,8 @@ Start every finding with one of these:
   five that matter most and say "plus N similar" in the summary.
 - **Re-reviews** look only at what changed since the last review and post
   **Must fix** findings only, so reviewing and fixing can't loop.
+- **Review rounds are capped at twenty,** as on Playthroughd. After that a
+  Minor is answered and resolved; a Must fix is still fixed.
 
 ## Before posting a finding
 
@@ -45,11 +48,11 @@ Start every finding with one of these:
 
 ## Rules stay true
 
-When a pull request changes how something works, check CLAUDE.md, `docs/`
-and the ADRs for statements it makes untrue: a threshold, a retention
-period, a file name, a module boundary, a part in `docs/parts.md`. An untrue
-rule left behind is a Must fix. A new kind of work with no rule covering it
-is worth a Minor suggesting one.
+When a pull request changes how something works, check CLAUDE.md,
+`.claude/rules/`, `docs/` and the ADRs for statements it makes untrue: a
+threshold, a retention period, a file name, a module boundary, a part in
+`docs/parts.md`. An untrue rule left behind is a Must fix. A new kind of work
+with no rule covering it is worth a Minor suggesting one.
 
 ## The automatic review (OpenCodeReview)
 

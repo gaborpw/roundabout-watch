@@ -6,6 +6,10 @@ Dates are when the change landed.
 
 ## Unreleased
 
+- **Shorter rules in every session** (Peter's ask, 2026-12-23). CLAUDE.md
+  keeps what every task needs. The code rules moved to
+  `.claude/rules/code.md`, steps and shopping to `docs/how-we-work.md`. No
+  rule changed, and each keeps its number.
 - **One automatic review per pull request** (2026-12-23). It runs when the
   pull request opens ready or leaves draft, not on every push. Draft and back
   to ready asks for another.

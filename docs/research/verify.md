@@ -6,6 +6,17 @@ primary source; then the source and date go in the "Checked" column and the
 code comment is fixed. Nothing here may still be unverified when the system
 runs live or anything is shared with anyone.
 
+## Where to look: primary sources (CLAUDE.md 42)
+
+The owner's own docs: NVIDIA (CUDA, its drivers, TensorRT), PyTorch, the
+detector's and tracker's own docs and repos, OpenCV, docs.python.org, PyPI,
+the camera maker's spec sheets and manuals, ODOT's OHGO API docs, the Ohio
+Revised Code (codes.ohio.gov), FHWA reports, and peer-reviewed papers for
+thresholds. Blogs and forums are for finding the primary page, not replacing
+it.
+
+## The list
+
 | Fact | Used in | Why it's unverified | Checked |
 |---|---|---|---|
 | The UniFi PoE Adapter (15W) is 802.3af and powers the CX410 | `docs/parts.md` | Ubiquiti's page doesn't name the standard; resellers do | |
