@@ -53,7 +53,9 @@ is worth a Minor suggesting one.
 
 ## The automatic review (OpenCodeReview)
 
-Every pull request also gets OpenCodeReview's comments (ADR 0010). Its
+Every pull request also gets OpenCodeReview's comments (ADR 0010) once, when
+it opens ready or leaves draft. A later push isn't reviewed; when Peter asks
+for another review, turn the pull request to draft and back to ready. Its
 findings are claims to verify, not orders:
 
 - Trace a real path from a caller or an input to the failure. If the path is
